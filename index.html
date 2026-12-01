@@ -62,24 +62,35 @@
         .trust-item { display: flex; align-items: center; gap: 12px; font-size: 0.9rem; font-weight: 600; color: var(--text-body); }
         .trust-item svg { width: 20px; height: 20px; stroke: var(--copper); fill: none; stroke-width: 2; }
 
-        /* Offerings Section */
+        /* Sections */
         .sec { padding: 100px 0; }
         .sec-head { text-align: center; margin-bottom: 64px; }
         .sec-head .label { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--copper); letter-spacing: 2px; margin-bottom: 12px; display: block; }
         .sec-head h2 { font-size: 2.5rem; color: var(--plum); margin-bottom: 16px; }
         .sec-head p { max-width: 600px; margin: 0 auto; color: var(--text-body); font-size: 1.05rem; }
 
-        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-        @media(max-width: 900px) { .grid-3 { grid-template-columns: 1fr; } .hero-stats { gap: 24px; } }
-
-        .offer-card { background: var(--cream); border-radius: var(--radius-lg); padding: 40px 32px; border: 1px solid transparent; transition: 0.3s; position: relative; overflow: hidden; }
-        .offer-card:hover { background: var(--white); border-color: var(--border); box-shadow: var(--shadow); transform: translateY(-4px); }
-        .offer-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--grad); transform: scaleX(0); transform-origin: left; transition: transform 0.4s; }
-        .offer-card:hover::before { transform: scaleX(1); }
-        .offer-ico { width: 60px; height: 60px; background: var(--plum); border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px; }
-        .offer-ico svg { width: 28px; height: 28px; stroke: var(--peach); fill: none; stroke-width: 2; }
-        .offer-card h3 { font-family: 'Inter', sans-serif; font-size: 1.2rem; font-weight: 700; color: var(--plum); margin-bottom: 12px; }
-        .offer-card p { font-size: 0.95rem; color: var(--text-body); }
+        /* Store / Products Grid */
+        .store-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+        @media(max-width: 900px) { .store-grid { grid-template-columns: 1fr; } }
+        
+        .product-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; transition: 0.3s; display: flex; flex-direction: column; }
+        .product-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+        
+        /* Card Top Graphic */
+        .product-visual { height: 180px; background: var(--plum); display: flex; align-items: center; justify-content: center; color: var(--blush); font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; position: relative; }
+        .product-visual span { background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .product-badge { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); color: var(--white); padding: 4px 12px; border-radius: 50px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; }
+        
+        .product-info { padding: 28px; display: flex; flex-direction: column; flex-grow: 1; }
+        .product-info h3 { font-family: 'Inter', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--plum); margin-bottom: 8px; }
+        .product-info p { font-size: 0.9rem; color: var(--text-body); margin-bottom: 24px; flex-grow: 1; }
+        
+        .product-footer { display: flex; align-items: center; justify-content: space-between; margin-top: auto; }
+        .product-price { font-size: 1.5rem; font-weight: 800; color: var(--plum); }
+        .product-price span { font-size: 0.85rem; color: var(--text-muted); text-decoration: line-through; margin-right: 4px; font-weight: 400; }
+        
+        .buy-btn { padding: 10px 20px; background: var(--plum); color: var(--white); border-radius: 50px; font-weight: 600; font-size: 0.85rem; border: none; cursor: pointer; transition: 0.3s; }
+        .buy-btn:hover { background: var(--copper); }
 
         /* How It Works */
         .how { background: var(--plum); color: var(--white); position: relative; overflow: hidden; }
@@ -129,7 +140,7 @@
         <div class="container nav">
             <a href="#" class="logo">Oravia<span>Digital</span></a>
             <div class="nav-links">
-                <a href="#offerings">Offerings</a>
+                <a href="#store">Digital Store</a>
                 <a href="#how">How It Works</a>
                 <a href="#subscriptions">Membership</a>
                 <a href="#reviews">Reviews</a>
@@ -145,7 +156,7 @@
                 <h1>Curated templates & assets, <em>delivered instantly</em></h1>
                 <p>Oravia Digital brings you beautifully crafted files, professional templates, in-depth guidebooks, and premium subscriptions designed to help you launch faster.</p>
                 <div class="hero-btns">
-                    <a href="#offerings" class="btn btn-gold">Explore Collection →</a>
+                    <a href="#store" class="btn btn-gold">Browse Store →</a>
                     <a href="#subscriptions" class="btn btn-ghost">View Membership</a>
                 </div>
                 <div class="hero-stats">
@@ -166,29 +177,62 @@
         </div>
     </div>
 
-    <!-- Offerings -->
-    <section class="sec" id="offerings">
+    <!-- Store Section -->
+    <section class="sec" id="store">
         <div class="container">
             <div class="sec-head">
-                <span class="label">Our Catalog</span>
+                <span class="label">Digital Store</span>
                 <h2>Smarter files, faster results</h2>
                 <p>Every asset has been fully optimized to save you hours of work so you can focus on building your business.</p>
             </div>
-            <div class="grid-3">
-                <div class="offer-card">
-                    <div class="offer-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
-                    <h3>Premium Templates</h3>
-                    <p>Pre-designed document structures, creative assets, and layout systems. Drag, drop, edit, and finish in minutes.</p>
+            
+            <div class="store-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-visual">
+                        Oravia<span>Kit</span>
+                        <div class="product-badge">Template</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Social Media Starter Kit</h3>
+                        <p>30+ premium templates designed specifically for growing brands. Fully customizable in minutes.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>$39</span>$19</div>
+                            <a href="#" target="_blank" class="buy-btn">Buy Now</a>
+                        </div>
+                    </div>
                 </div>
-                <div class="offer-card">
-                    <div class="offer-ico"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-                    <h3>Expert Guides</h3>
-                    <p>Thorough, structured tutorials and resources helping you master new digital strategies smoothly.</p>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-visual">
+                        Oravia<span>Guide</span>
+                        <div class="product-badge">Ebook</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>The Digital Brand Blueprint</h3>
+                        <p>An in-depth guide detailing how to launch, market, and automate a digital-first product business.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>$49</span>$24</div>
+                            <a href="#" target="_blank" class="buy-btn">Buy Now</a>
+                        </div>
+                    </div>
                 </div>
-                <div class="offer-card">
-                    <div class="offer-ico"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
-                    <h3>Subscriptions</h3>
-                    <p>Ongoing monthly kits, continuous library access, and priority updates to keep your project fully equipped.</p>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-visual">
+                        Oravia<span>Pro</span>
+                        <div class="product-badge">Sheet</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Client Onboarding System</h3>
+                        <p>Pre-packaged sheets, questionnaires, and email swipes to onboard high-ticket clients flawlessly.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>$59</span>$29</div>
+                            <a href="#" target="_blank" class="buy-btn">Buy Now</a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -297,7 +341,7 @@
                 </div>
                 <div class="foot-col">
                     <h4>Navigation</h4>
-                    <a href="#offerings">Offerings</a>
+                    <a href="#store">Store</a>
                     <a href="#how">How It Works</a>
                     <a href="#subscriptions">Membership</a>
                 </div>
