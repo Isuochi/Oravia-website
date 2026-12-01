@@ -30,7 +30,7 @@
             font-family: 'Inter', sans-serif;
             color: var(--text-dark);
             background: var(--white);
-            line-height: 1.6;
+            line-height: 1.7;
             overflow-x: hidden;
         }
         a { text-decoration: none; color: inherit; }
@@ -49,7 +49,7 @@
             gap: 10px;
             padding: 16px 32px;
             border-radius: 50px;
-            font-size: 0.95rem;
+            font-size: 1.05rem;
             font-weight: 600;
             cursor: pointer;
             transition: 0.3s;
@@ -106,14 +106,14 @@
         /* Hero Section */
         .hero {
             background: var(--plum);
-            padding: 120px 0 80px;
+            padding: 140px 0 100px;
             text-align: center;
             color: var(--white);
             position: relative;
         }
         .hero h1 {
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            margin-bottom: 24px;
+            font-size: clamp(3rem, 6vw, 4.5rem);
+            margin-bottom: 32px;
         }
         .hero h1 em {
             font-style: normal;
@@ -123,10 +123,10 @@
             font-weight: 700;
         }
         .hero p {
-            max-width: 600px;
-            margin: 0 auto 40px;
+            max-width: 650px;
+            margin: 0 auto 50px;
             color: rgba(255,255,255,0.85);
-            font-size: 1.1rem;
+            font-size: 1.25rem;
         }
         .hero-btns {
             display: flex;
@@ -154,7 +154,7 @@
             -webkit-text-fill-color: transparent;
         }
         .hero-stat p {
-            font-size: 0.85rem;
+            font-size: 0.95rem;
             color: rgba(255,255,255,0.5);
         }
 
@@ -187,27 +187,27 @@
         }
 
         /* Sections */
-        .sec { padding: 100px 0; }
-        .sec-head { text-align: center; margin-bottom: 64px; }
+        .sec { padding: 120px 0; }
+        .sec-head { text-align: center; margin-bottom: 80px; }
         .sec-head .label {
-            font-size: 0.8rem;
+            font-size: 0.9rem;
             font-weight: 700;
             text-transform: uppercase;
             color: var(--copper);
-            letter-spacing: 2px;
-            margin-bottom: 12px;
+            letter-spacing: 2px; margin-bottom: 32px;
+            margin-bottom: 16px;
             display: block;
         }
-        .sec-head h2 {
+        .sec-head h2 { font-size: 2.8rem;
             font-size: 2.5rem;
             color: var(--plum);
-            margin-bottom: 16px;
+            margin-bottom: 32px;
         }
         .sec-head p {
-            max-width: 600px;
+            max-width: 650px;
             margin: 0 auto;
             color: var(--text-body);
-            font-size: 1.05rem;
+            font-size: 1.35rem; line-height: 1.7;
         }
 
         /* 3-column grid utility */
@@ -291,17 +291,17 @@
         }
         .product-info h3 {
             font-family: 'Inter', sans-serif;
-            font-size: 1.15rem;
+            font-size: 1.35rem;
             font-weight: 700;
             color: var(--plum);
-            margin-bottom: 12px;
-            min-height: 44px;
+            margin-bottom: 16px;
+            min-height: 56px;
         }
         .product-info p {
             color: var(--text-body);
-            margin-bottom: 24px;
-            font-size: 0.95rem;
-            line-height: 1.6;
+            margin-bottom: 32px;
+            font-size: 1.05rem;
+            line-height: 1.7;
             flex-grow: 1;
         }
 
@@ -317,7 +317,7 @@
             color: var(--plum);
         }
         .product-price span {
-            font-size: 0.85rem;
+            font-size: 0.95rem;
             color: var(--text-muted);
             text-decoration: line-through;
             margin-right: 4px;
@@ -325,12 +325,12 @@
         }
 
         .buy-btn {
-            padding: 10px 20px;
+            padding: 16px 32px;
             background: var(--plum);
             color: var(--white);
             border-radius: 50px;
             font-weight: 600;
-            font-size: 0.85rem;
+            font-size: 0.95rem;
             border: none;
             cursor: pointer;
             transition: 0.3s;
@@ -371,13 +371,13 @@
             font-family: 'Inter', sans-serif;
             font-size: 1.25rem;
             font-weight: 700;
-            margin-bottom: 12px;
+            margin-bottom: 16px;
         }
         .how-step p {
             max-width: 280px;
             margin: 0 auto;
             color: rgba(255,255,255,0.7);
-            font-size: 0.95rem;
+            font-size: 1.05rem;
         }
 
         /* Subscriptions Section */
@@ -399,18 +399,18 @@
         .subs-content h2 {
             font-size: 2.5rem;
             color: var(--plum);
-            margin-bottom: 16px;
+            margin-bottom: 32px;
         }
         .subs-content p {
             color: var(--text-body);
             margin-bottom: 32px;
-            font-size: 1.05rem;
+            font-size: 1.35rem; line-height: 1.7;
         }
         .subs-list {
             list-style: none;
         }
         .subs-list li {
-            margin-bottom: 16px;
+            margin-bottom: 32px;
             display: flex;
             align-items: flex-start;
             gap: 12px;
@@ -439,10 +439,10 @@
             background: rgba(185,111,75,0.1);
             color: var(--copper);
             font-weight: 700;
-            font-size: 0.8rem;
+            font-size: 0.9rem;
             text-transform: uppercase;
             border-radius: 50px;
-            margin-bottom: 24px;
+            margin-bottom: 32px;
         }
         .subs-content h3 {
             font-family: 'Playfair Display', serif;
@@ -482,13 +482,13 @@
         .stars {
             display: flex;
             gap: 4px;
-            margin-bottom: 16px;
+            margin-bottom: 32px;
             color: var(--copper);
         }
         .testi-card p {
             font-style: italic;
             color: var(--text-body);
-            margin-bottom: 24px;
+            margin-bottom: 32px;
         }
         .author {
             display: flex;
@@ -509,7 +509,7 @@
         }
         .author h4 {
             font-family: 'Inter', sans-serif;
-            font-size: 0.95rem;
+            font-size: 1.05rem;
             font-weight: 700;
             color: var(--plum);
         }
@@ -534,7 +534,7 @@
         }
         .foot-col h4 {
             font-family: 'Inter', sans-serif;
-            font-size: 0.8rem;
+            font-size: 0.9rem;
             font-weight: 700;
             text-transform: uppercase;
             color: var(--blush);
@@ -543,7 +543,7 @@
         }
         .foot-col a {
             display: block;
-            margin-bottom: 12px;
+            margin-bottom: 16px;
             color: rgba(255,255,255,0.7);
             font-size: 0.9rem;
             transition: 0.3s;
@@ -555,7 +555,7 @@
             padding-top: 32px;
             border-top: 1px solid rgba(255,255,255,0.05);
             text-align: center;
-            font-size: 0.85rem;
+            font-size: 0.95rem;
         }
 
         /* Custom scrollbar */
@@ -592,7 +592,7 @@
     <!-- Hero -->
     <section class="hero">
         <div class="container">
-            <p style="text-transform: uppercase; letter-spacing: 2px; color: var(--blush); font-weight: 700; font-size: 0.85rem; margin-bottom: 16px;">Instant Digital Access</p>
+            <p style="text-transform: uppercase; letter-spacing: 2px; margin-bottom: 32px; color: var(--blush); font-weight: 700; font-size: 0.95rem; margin-bottom: 16px;">Instant Digital Access</p>
             <h1>Curated templates & assets, <em>delivered instantly</em></h1>
             <p>Oravia Digital brings you beautifully crafted files, professional templates, in-depth guidebooks, and premium subscriptions designed to help you launch faster.</p>
             <div class="hero-btns">
@@ -660,20 +660,21 @@
                     </div>
                 </div>
 
-                <!-- Product 3 (Coming Soon) -->
-                <div class="product-card" style="opacity: 0.6;">
-                    <div class="product-visual">
-                        <div style="width: 100%; height: 180px; background: var(--plum-light); display: flex; align-items: center; justify-content: center;">
-                            <span style="font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--blush); background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Oravia<span style="-webkit-text-fill-color: var(--plum-light); background: none;">Kit</span></span>
+                <!-- Product 3 (Fitness & Wellness - Coming Soon) -->
+                <div class="product-card" style="opacity: 0.7;">
+                    <div class="product-visual" style="background: linear-gradient(135deg, #2D4A3E, #4A7C59);">
+                        <div style="width: 100%; height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #E8F5E9;">
+                            <span style="font-family: Playfair Display, serif; font-size: 1.8rem; font-weight: 700; margin-bottom: 8px;">Vitality &amp; Wellness</span>
+                            <span style="font-size: 0.95rem; opacity: 0.9; letter-spacing: 1px; text-transform: uppercase;">Fitness Series</span>
                         </div>
-                        <div class="product-badge" style="background: var(--copper);">Coming Soon</div>
+                        <div class="product-badge" style="background: #4A7C59; color: #FFF;">Coming Soon</div>
                     </div>
                     <div class="product-info">
-                        <h3>Client Onboarding System</h3>
-                        <p>Pre-packaged sheets, questionnaires, and email swipes to onboard high-ticket clients flawlessly.</p>
+                        <h3>Midlife Vitality & Wellness Guide</h3>
+                        <p>Gentle mobility routines, sustainable nutrition guides, and daily wellness plans crafted specifically for vibrant living after 40.</p>
                         <div class="product-footer">
-                            <div class="product-price"><span>$59</span>$29</div>
-                            <button class="buy-btn" disabled style="background: #bdb9bc; cursor: not-allowed;">Unavailable</button>
+                            <div class="product-price"><span>$49</span>$29</div>
+                            <button class="buy-btn" disabled style="background: #bdb9bc; cursor: not-allowed; font-size: 1rem; padding: 14px 28px;">Launching Soon</button>
                         </div>
                     </div>
                 </div>
@@ -779,8 +780,8 @@
         <div class="container">
             <div class="foot-grid">
                 <div class="foot-brand">
-                    <a href="#" class="logo" style="margin-bottom: 16px; display: inline-block;">Oravia<span>Digital</span></a>
-                    <p style="font-size: 0.9rem; line-height: 1.6;">High-quality downloadable kits, resources, and monthly digital updates.</p>
+                    <a href="#" class="logo" style="margin-bottom: 32px; display: inline-block;">Oravia<span>Digital</span></a>
+                    <p style="font-size: 0.9rem; line-height: 1.7;">High-quality downloadable kits, resources, and monthly digital updates.</p>
                 </div>
                 <div class="foot-col">
                     <h4>Navigation</h4>
