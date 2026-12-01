@@ -273,14 +273,36 @@
             position: absolute;
             top: 16px;
             right: 16px;
-            background: rgba(255,255,255,0.15);
-            border: 1px solid rgba(255,255,255,0.25);
-            color: var(--white);
-            padding: 4px 12px;
+            background: rgba(185, 111, 75, 0.15);
+            border: 2px solid var(--copper);
+            color: var(--copper);
+            padding: 6px 12px;
             border-radius: 50px;
             font-size: 0.75rem;
-            font-weight: 600;
+            font-weight: 700;
             text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            box-shadow: 0 2px 8px rgba(185, 111, 75, 0.2);
+        }
+
+        .product-badge.arrow-badge {
+            top: 16px;
+            left: 16px;
+            right: auto;
+        }
+
+        .coming-arrow {
+            position: absolute;
+            top: 16px;
+            left: -20px;
+            width: 20px;
+            height: 20px;
+            border-top: 3px solid var(--copper);
+            border-right: 3px solid var(--copper);
+            transform: rotate(-45deg);
+            box-shadow: 0 2px 4px rgba(185, 111, 75, 0.2);
         }
 
         .product-info {
@@ -644,11 +666,12 @@
 
                 <!-- Product 2 (Coming Soon) -->
                 <div class="product-card" style="opacity: 0.6;">
-                    <div class="product-visual">
+                    <div class="product-visual" style="position: relative;">
+                        <div style="position: absolute; top: 16px; left: -20px; width: 20px; height: 20px; border-top: 3px solid var(--copper); border-right: 3px solid var(--copper); transform: rotate(-45deg); box-shadow: 0 2px 4px rgba(185, 111, 75, 0.2);"></div>
                         <div style="width: 100%; height: 180px; background: var(--plum-light); display: flex; align-items: center; justify-content: center;">
                             <span style="font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--blush); background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Oravia<span style="-webkit-text-fill-color: var(--plum-light); background: none;">Guide</span></span>
                         </div>
-                        <div class="product-badge" style="background: var(--copper);">Coming Soon</div>
+                        <div class="product-badge" style="background: rgba(185, 111, 75, 0.15); border: 2px solid var(--copper); color: var(--copper); padding: 6px 12px; border-radius: 50px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; display: flex; align-items: center; gap: 4px; box-shadow: 0 2px 8px rgba(185, 111, 75, 0.2);">Coming Soon</div>
                     </div>
                     <div class="product-info">
                         <h3>The Digital Brand Blueprint</h3>
@@ -662,12 +685,13 @@
 
                 <!-- Product 3 (Fitness & Wellness - Coming Soon) -->
                 <div class="product-card" style="opacity: 0.7;">
-                    <div class="product-visual" style="background: linear-gradient(135deg, #2D4A3E, #4A7C59);">
+                    <div class="product-visual" style="background: linear-gradient(135deg, #2D4A3E, #4A7C59); position: relative;">
+                        <div style="position: absolute; top: 16px; left: -20px; width: 20px; height: 20px; border-top: 3px solid #4A7C59; border-right: 3px solid #4A7C59; transform: rotate(-45deg);"></div>
                         <div style="width: 100%; height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #E8F5E9;">
                             <span style="font-family: Playfair Display, serif; font-size: 1.8rem; font-weight: 700; margin-bottom: 8px;">Vitality &amp; Wellness</span>
                             <span style="font-size: 0.95rem; opacity: 0.9; letter-spacing: 1px; text-transform: uppercase;">Fitness Series</span>
                         </div>
-                        <div class="product-badge" style="background: #4A7C59; color: #FFF;">Coming Soon</div>
+                        <div class="product-badge" style="background: #4A7C59; color: #FFF; padding: 6px 12px; border-radius: 50px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; box-shadow: 0 2px 8px rgba(74, 124, 89, 0.2);">Coming Soon</div>
                     </div>
                     <div class="product-info">
                         <h3>Midlife Vitality & Wellness Guide</h3>
