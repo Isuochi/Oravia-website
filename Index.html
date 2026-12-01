@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oravia Digital — Premium Digital Products</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --plum: #321526;
+            --plum-light: #4A2040;
+            --copper: #B96F4B;
+            --peach: #E19C82;
+            --blush: #F3C2C1;
+            --grad: linear-gradient(135deg, #B96F4B, #E19C82, #F3C2C1);
+            --cream: #FAF6F3;
+            --white: #FFFFFF;
+            --text-dark: #2A1220;
+            --text-body: #5C4450;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: var(--text-dark); background: var(--white); line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        
+        /* Header */
+        header { background: var(--plum); padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+        .nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--white); }
+        .logo span { background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .nav-links a { color: rgba(255,255,255,0.8); margin-left: 24px; text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+        .nav-links a:hover { color: var(--blush); }
+
+        /* Hero */
+        .hero { background: var(--plum); padding: 120px 0 80px; text-align: center; color: var(--white); position: relative; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 24px; }
+        .hero h1 em { font-style: normal; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { max-width: 600px; margin: 0 auto 40px; color: rgba(255,255,255,0.8); font-size: 1.1rem; }
+        .btn { display: inline-block; padding: 16px 36px; border-radius: 50px; background: var(--grad); color: var(--plum); font-weight: 700; text-decoration: none; transition: 0.3s; }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(185, 111, 75, 0.4); }
+
+        /* Info Section */
+        .info { padding: 100px 0; background: var(--cream); text-align: center; }
+        .info h2 { font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 16px; color: var(--plum); }
+        .info p { max-width: 700px; margin: 0 auto; color: var(--text-body); font-size: 1.1rem; }
+
+        /* Footer */
+        footer { background: #26101E; padding: 40px 0; color: rgba(255,255,255,0.6); text-align: center; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav">
+            <div class="logo">Oravia<span>Digital</span></div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="https://instagram.com/oraviahq" target="_blank">Instagram</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Deliver beautifully crafted digital assets, <em>instantly</em>.</h1>
+            <p>Premium templates, guides, and digital subscriptions curated specifically for you. Pay, download, and start creating right away.</p>
+            <a href="https://instagram.com/oraviahq" class="btn" target="_blank">Follow @oraviahq</a>
+        </div>
+    </section>
+
+    <section class="info" id="about">
+        <div class="container">
+            <h2>Oravia Digital</h2>
+            <p>We are a high-quality digital destination offering curated solutions that work right out of the box. Gain instant access to our downloadable kits, resources, and regular updates to help level up your output.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Oravia Digital. All rights reserved. | Instagram: @oraviahq</p>
+        </div>
+    </footer>
+
+</body>
+</html>
