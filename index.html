@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oravia Digital — Premium Digital Products</title>
+    <meta name="description" content="Premium digital templates, guides & subscriptions — instant delivery after checkout">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
     <style>
@@ -25,112 +26,552 @@
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
-        body { font-family: 'Inter', sans-serif; color: var(--text-dark); background: var(--white); line-height: 1.6; overflow-x: hidden; }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            background: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
         a { text-decoration: none; color: inherit; }
         .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-        h1, h2, h3 { font-family: 'Playfair Display', serif; line-height: 1.2; font-weight: 600; }
-        
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.2;
+            font-weight: 600;
+        }
+
         /* Buttons */
-        .btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 32px; border-radius: 50px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: 0.3s; border: 2px solid transparent; }
-        .btn-gold { background: var(--grad); color: var(--plum); }
-        .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(185,111,75,0.35); }
-        .btn-ghost { background: transparent; color: var(--white); border-color: rgba(255,255,255,0.25); }
-        .btn-ghost:hover { border-color: var(--blush); background: rgba(243,194,193,0.08); transform: translateY(-2px); }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            border: 2px solid transparent;
+        }
+        .btn-gold {
+            background: var(--grad);
+            color: var(--plum);
+        }
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(185,111,75,0.35);
+        }
+        .btn-ghost {
+            background: transparent;
+            color: var(--white);
+            border-color: rgba(255,255,255,0.25);
+        }
+        .btn-ghost:hover {
+            border-color: var(--blush);
+            background: rgba(243,194,193,0.08);
+            transform: translateY(-2px);
+        }
 
         /* Header */
-        header { background: var(--plum); padding: 20px 0; position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid rgba(255,255,255,0.08); }
+        header {
+            background: var(--plum);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
         .nav { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--white); }
-        .logo span { background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .nav-links a { color: rgba(255,255,255,0.8); margin-left: 24px; font-size: 0.9rem; transition: 0.3s; }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--white);
+        }
+        .logo span {
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-links a {
+            color: rgba(255,255,255,0.8);
+            margin-left: 24px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
         .nav-links a:hover { color: var(--blush); }
 
-        /* Hero */
-        .hero { background: var(--plum); padding: 120px 0 80px; text-align: center; color: var(--white); position: relative; }
-        .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 24px; }
-        .hero h1 em { font-style: normal; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .hero p { max-width: 600px; margin: 0 auto 40px; color: rgba(255,255,255,0.8); font-size: 1.1rem; }
-        .hero-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-        
-        .hero-stats { display: flex; gap: 48px; justify-content: center; margin-top: 64px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.08); }
-        .hero-stat h3 { font-family: 'Inter', sans-serif; font-size: 2rem; font-weight: 700; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .hero-stat p { font-size: 0.85rem; color: rgba(255,255,255,0.5); }
+        /* Hero Section */
+        .hero {
+            background: var(--plum);
+            padding: 120px 0 80px;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+        }
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 24px;
+        }
+        .hero h1 em {
+            font-style: normal;
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+        }
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 40px;
+            color: rgba(255,255,255,0.85);
+            font-size: 1.1rem;
+        }
+        .hero-btns {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .hero-stats {
+            display: flex;
+            gap: 48px;
+            justify-content: center;
+            margin-top: 64px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+        .hero-stat {
+            text-align: center;
+        }
+        .hero-stat h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-stat p {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+        }
 
         /* Trust Bar */
-        .trust-bar { background: var(--cream); padding: 32px 0; border-bottom: 1px solid var(--border); }
-        .trust-row { display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; }
-        .trust-item { display: flex; align-items: center; gap: 12px; font-size: 0.9rem; font-weight: 600; color: var(--text-body); }
-        .trust-item svg { width: 20px; height: 20px; stroke: var(--copper); fill: none; stroke-width: 2; }
+        .trust-bar {
+            background: var(--cream);
+            padding: 32px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .trust-row {
+            display: flex;
+            justify-content: center;
+            gap: 48px;
+            flex-wrap: wrap;
+        }
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-body);
+        }
+        .trust-item svg {
+            width: 20px;
+            height: 20px;
+            stroke: var(--copper);
+            fill: none;
+            stroke-width: 2;
+        }
 
         /* Sections */
         .sec { padding: 100px 0; }
         .sec-head { text-align: center; margin-bottom: 64px; }
-        .sec-head .label { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--copper); letter-spacing: 2px; margin-bottom: 12px; display: block; }
-        .sec-head h2 { font-size: 2.5rem; color: var(--plum); margin-bottom: 16px; }
-        .sec-head p { max-width: 600px; margin: 0 auto; color: var(--text-body); font-size: 1.05rem; }
+        .sec-head .label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--copper);
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            display: block;
+        }
+        .sec-head h2 {
+            font-size: 2.5rem;
+            color: var(--plum);
+            margin-bottom: 16px;
+        }
+        .sec-head p {
+            max-width: 600px;
+            margin: 0 auto;
+            color: var(--text-body);
+            font-size: 1.05rem;
+        }
+
+        /* 3-column grid utility */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        @media (max-width: 900px) {
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+        }
 
         /* Store / Products Grid */
-        .store-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-        @media(max-width: 900px) { .store-grid { grid-template-columns: 1fr; } }
-        
-        .product-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; transition: 0.3s; display: flex; flex-direction: column; }
-        .product-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
-        
+        .store-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+        @media(max-width: 900px) {
+            .store-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .product-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow);
+        }
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(50,21,38,0.12);
+        }
+
         /* Card Top Graphic */
-        .product-visual { height: 180px; background: var(--plum); display: flex; align-items: center; justify-content: center; color: var(--blush); font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; position: relative; }
-        .product-visual span { background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .product-badge { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); color: var(--white); padding: 4px 12px; border-radius: 50px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; }
-        
-        .product-info { padding: 28px; display: flex; flex-direction: column; flex-grow: 1; }
-        .product-info h3 { font-family: 'Inter', sans-serif; font-size: 1.15rem; font-weight: 700; color: var(--plum); margin-bottom: 12px; min-height: 44px; }
-        .product-info p { font-size: 0.9rem; color: var(--text-body); margin-bottom: 24px; flex-grow: 1; line-height: 1.6; }
-        
-        .product-footer { display: flex; align-items: center; justify-content: space-between; margin-top: auto; }
-        .product-price { font-size: 1.5rem; font-weight: 800; color: var(--plum); }
-        .product-price span { font-size: 0.85rem; color: var(--text-muted); text-decoration: line-through; margin-right: 4px; font-weight: 400; }
-        
-        .buy-btn { padding: 10px 20px; background: var(--plum); color: var(--white); border-radius: 50px; font-weight: 600; font-size: 0.85rem; border: none; cursor: pointer; transition: 0.3s; }
-        .buy-btn:hover { background: var(--copper); }
+        .product-visual {
+            height: 180px;
+            background: var(--plum);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--blush);
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            position: relative;
+        }
+        .product-visual span {
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .product-badge {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.25);
+            color: var(--white);
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .product-info {
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .product-info h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--plum);
+            margin-bottom: 12px;
+            min-height: 44px;
+        }
+        .product-info p {
+            color: var(--text-body);
+            margin-bottom: 24px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            flex-grow: 1;
+        }
+
+        .product-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: auto;
+        }
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--plum);
+        }
+        .product-price span {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-decoration: line-through;
+            margin-right: 4px;
+            font-weight: 400;
+        }
+
+        .buy-btn {
+            padding: 10px 20px;
+            background: var(--plum);
+            color: var(--white);
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .buy-btn:hover {
+            background: var(--copper);
+        }
 
         /* How It Works */
-        .how { background: var(--plum); color: var(--white); position: relative; overflow: hidden; }
-        .how-step { text-align: center; }
-        .how-num { width: 72px; height: 72px; background: rgba(225,156,130,0.08); border: 2px solid rgba(225,156,130,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-size: 1.5rem; font-weight: 700; color: var(--peach); }
-        .how-step h3 { font-family: 'Inter', sans-serif; font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; }
-        .how-step p { max-width: 280px; margin: 0 auto; color: rgba(255,255,255,0.7); font-size: 0.95rem; }
+        .how {
+            background: var(--plum);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        .how-step {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            margin: 0 1rem;
+        }
+        .how-num {
+            width: 72px;
+            height: 72px;
+            background: rgba(225,156,130,0.08);
+            border: 2px solid rgba(225,156,130,0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--peach);
+        }
+        .how-step h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .how-step p {
+            max-width: 280px;
+            margin: 0 auto;
+            color: rgba(255,255,255,0.7);
+            font-size: 0.95rem;
+        }
 
         /* Subscriptions Section */
-        .subs { padding: 100px 0; background: var(--cream); }
-        .subs-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
-        @media(max-width: 900px) { .subs-wrap { grid-template-columns: 1fr; } }
-        .subs-content h2 { font-size: 2.5rem; color: var(--plum); margin-bottom: 16px; }
-        .subs-content p { color: var(--text-body); margin-bottom: 32px; font-size: 1.05rem; }
-        .subs-list { list-style: none; }
-        .subs-list li { margin-bottom: 16px; display: flex; align-items: flex-start; gap: 12px; color: var(--text-body); }
-        .subs-list svg { width: 20px; height: 20px; stroke: var(--copper); fill: none; stroke-width: 2.5; flex-shrink: 0; }
+        .subs {
+            padding: 100px 0;
+            background: var(--cream);
+        }
+        .subs-wrap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+        @media(max-width: 900px) {
+            .subs-wrap {
+                grid-template-columns: 1fr;
+            }
+        }
+        .subs-content h2 {
+            font-size: 2.5rem;
+            color: var(--plum);
+            margin-bottom: 16px;
+        }
+        .subs-content p {
+            color: var(--text-body);
+            margin-bottom: 32px;
+            font-size: 1.05rem;
+        }
+        .subs-list {
+            list-style: none;
+        }
+        .subs-list li {
+            margin-bottom: 16px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            color: var(--text-body);
+        }
+        .subs-list svg {
+            width: 20px;
+            height: 20px;
+            stroke: var(--copper);
+            fill: none;
+            stroke-width: 2.5;
+            flex-shrink: 0;
+        }
 
-        .subs-card { background: var(--white); border-radius: var(--radius-lg); padding: 48px; border: 1px solid var(--border); box-shadow: var(--shadow); }
-        .subs-badge { display: inline-block; padding: 6px 14px; background: rgba(185,111,75,0.1); color: var(--copper); font-weight: 700; font-size: 0.8rem; text-transform: uppercase; border-radius: 50px; margin-bottom: 24px; }
-        .subs-price { font-size: 3rem; font-weight: 800; color: var(--plum); margin-bottom: 12px; }
-        .subs-price span { font-size: 1rem; color: var(--text-muted); font-weight: 400; }
+        .subs-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 48px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        .subs-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            background: rgba(185,111,75,0.1);
+            color: var(--copper);
+            font-weight: 700;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            border-radius: 50px;
+            margin-bottom: 24px;
+        }
+        .subs-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--plum);
+            margin-bottom: 8px;
+        }
+        .subs-content p {
+            color: var(--text-body);
+            margin-bottom: 0;
+        }
+        .subs-price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--plum);
+            margin: 24px 0;
+        }
+        .subs-price span {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
 
         /* Testimonials */
-        .testi-card { background: var(--white); border-radius: var(--radius-lg); padding: 32px; border: 1px solid var(--border); transition: 0.3s; }
-        .testi-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
-        .stars { display: flex; gap: 4px; margin-bottom: 16px; color: var(--copper); }
-        .testi-card p { font-style: italic; color: var(--text-body); margin-bottom: 24px; }
-        .author { display: flex; align-items: center; gap: 12px; }
-        .avatar { width: 44px; height: 44px; background: var(--plum); border-radius: 50%; color: var(--blush); font-family: 'Playfair Display', serif; display: flex; align-items: center; justify-content: center; font-weight: 700; }
-        .author h4 { font-family: 'Inter', sans-serif; font-size: 0.95rem; font-weight: 700; color: var(--plum); }
+        .testi-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            border: 1px solid var(--border);
+            transition: 0.3s;
+            box-shadow: var(--shadow);
+        }
+        .testi-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(50,21,38,0.12);
+        }
+        .stars {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 16px;
+            color: var(--copper);
+        }
+        .testi-card p {
+            font-style: italic;
+            color: var(--text-body);
+            margin-bottom: 24px;
+        }
+        .author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .avatar {
+            width: 44px;
+            height: 44px;
+            background: var(--plum);
+            border-radius: 50%;
+            color: var(--blush);
+            font-family: 'Playfair Display', serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+        .author h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--plum);
+        }
 
         /* Footer */
-        footer { background: #26101E; padding: 64px 0 32px; color: rgba(255,255,255,0.6); border-top: 1px solid rgba(255,255,255,0.05); }
-        .foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
-        @media(max-width: 768px) { .foot-grid { grid-template-columns: 1fr; } }
-        .foot-col h4 { font-family: 'Inter', sans-serif; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--blush); margin-bottom: 20px; letter-spacing: 1px; }
-        .foot-col a { display: block; margin-bottom: 12px; color: rgba(255,255,255,0.7); font-size: 0.9rem; transition: 0.3s; }
-        .foot-col a:hover { color: var(--blush); }
-        .foot-bottom { padding-top: 32px; border-top: 1px solid rgba(255,255,255,0.05); text-align: center; font-size: 0.85rem; }
+        footer {
+            background: #26101E;
+            padding: 64px 0 32px;
+            color: rgba(255,255,255,0.6);
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+        @media(max-width: 768px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .foot-col h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--blush);
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        .foot-col a {
+            display: block;
+            margin-bottom: 12px;
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+        .foot-col a:hover {
+            color: var(--blush);
+        }
+        .foot-bottom {
+            padding-top: 32px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--cream);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--grad);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            opacity: 0.8;
+        }
     </style>
 </head>
 <body>
@@ -140,7 +581,7 @@
         <div class="container nav">
             <a href="#" class="logo">Oravia<span>Digital</span></a>
             <div class="nav-links">
-                <a href="#store">Digital Store</a>
+                <a href="#store">Store</a>
                 <a href="#how">How It Works</a>
                 <a href="#subscriptions">Membership</a>
                 <a href="#reviews">Reviews</a>
@@ -151,19 +592,17 @@
     <!-- Hero -->
     <section class="hero">
         <div class="container">
-            <div class="hero-inner">
-                <p style="text-transform: uppercase; letter-spacing: 2px; color: var(--blush); font-weight: 700; font-size: 0.85rem; margin-bottom: 16px;">Instant Digital Access</p>
-                <h1>Curated templates & assets, <em>delivered instantly</em></h1>
-                <p>Oravia Digital brings you beautifully crafted files, professional templates, in-depth guidebooks, and premium subscriptions designed to help you launch faster.</p>
-                <div class="hero-btns">
-                    <a href="#store" class="btn btn-gold">Browse Store →</a>
-                    <a href="#subscriptions" class="btn btn-ghost">View Membership</a>
-                </div>
-                <div class="hero-stats">
-                    <div class="hero-stat"><h3>500+</h3><p>Active Users</p></div>
-                    <div class="hero-stat"><h3>120+</h3><p>Prebuilt Assets</p></div>
-                    <div class="hero-stat"><h3>Instant</h3><p>Auto-Delivery</p></div>
-                </div>
+            <p style="text-transform: uppercase; letter-spacing: 2px; color: var(--blush); font-weight: 700; font-size: 0.85rem; margin-bottom: 16px;">Instant Digital Access</p>
+            <h1>Curated templates & assets, <em>delivered instantly</em></h1>
+            <p>Oravia Digital brings you beautifully crafted files, professional templates, in-depth guidebooks, and premium subscriptions designed to help you launch faster.</p>
+            <div class="hero-btns">
+                <a href="#store" class="btn btn-gold">Browse Store →</a>
+                <a href="#subscriptions" class="btn btn-ghost">View Membership</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat"><h3>500+</h3><p>Active Users</p></div>
+                <div class="hero-stat"><h3>120+</h3><p>Prebuilt Assets</p></div>
+                <div class="hero-stat"><h3>Instant</h3><p>Auto-Delivery</p></div>
             </div>
         </div>
     </section>
@@ -173,7 +612,7 @@
         <div class="container trust-row">
             <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Secure Checkout</div>
             <div class="trust-item"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> Download Instantly</div>
-            <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Meticulously Crafted</div>
+            <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Meticulously Crafted</div>
         </div>
     </div>
 
@@ -185,12 +624,12 @@
                 <h2>Smarter files, faster results</h2>
                 <p>Every asset has been fully optimized to save you hours of work so you can focus on building your business.</p>
             </div>
-            
+
             <div class="store-grid">
-                <!-- Product 1 (REAL SELAR PRODUCT) -->
+                <!-- Product 1 (LIVE - Email Starter Pack) -->
                 <div class="product-card">
                     <div class="product-visual">
-                        Oravia<span>Pack</span>
+                        <img src="email-pack.png" alt="Email Starter Pack" style="width: 100%; height: 180px; object-fit: cover;">
                         <div class="product-badge">Active</div>
                     </div>
                     <div class="product-info">
@@ -203,34 +642,38 @@
                     </div>
                 </div>
 
-                <!-- Product 2 -->
-                <div class="product-card">
+                <!-- Product 2 (Coming Soon) -->
+                <div class="product-card" style="opacity: 0.6;">
                     <div class="product-visual">
-                        Oravia<span>Guide</span>
-                        <div class="product-badge">Ebook</div>
+                        <div style="width: 100%; height: 180px; background: var(--plum-light); display: flex; align-items: center; justify-content: center;">
+                            <span style="font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--blush); background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Oravia<span style="-webkit-text-fill-color: var(--plum-light); background: none;">Guide</span></span>
+                        </div>
+                        <div class="product-badge" style="background: var(--copper);">Coming Soon</div>
                     </div>
                     <div class="product-info">
                         <h3>The Digital Brand Blueprint</h3>
                         <p>An in-depth guide detailing how to launch, market, and automate a digital-first product business.</p>
                         <div class="product-footer">
                             <div class="product-price"><span>$49</span>$24</div>
-                            <a href="https://instagram.com/oraviahq" target="_blank" class="buy-btn">Inquire</a>
+                            <button class="buy-btn" disabled style="background: #bdb9bc; cursor: not-allowed;">Unavailable</button>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 3 -->
-                <div class="product-card">
+                <!-- Product 3 (Coming Soon) -->
+                <div class="product-card" style="opacity: 0.6;">
                     <div class="product-visual">
-                        Oravia<span>Kit</span>
-                        <div class="product-badge">Sheet</div>
+                        <div style="width: 100%; height: 180px; background: var(--plum-light); display: flex; align-items: center; justify-content: center;">
+                            <span style="font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--blush); background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Oravia<span style="-webkit-text-fill-color: var(--plum-light); background: none;">Kit</span></span>
+                        </div>
+                        <div class="product-badge" style="background: var(--copper);">Coming Soon</div>
                     </div>
                     <div class="product-info">
                         <h3>Client Onboarding System</h3>
                         <p>Pre-packaged sheets, questionnaires, and email swipes to onboard high-ticket clients flawlessly.</p>
                         <div class="product-footer">
                             <div class="product-price"><span>$59</span>$29</div>
-                            <a href="https://instagram.com/oraviahq" target="_blank" class="buy-btn">Inquire</a>
+                            <button class="buy-btn" disabled style="background: #bdb9bc; cursor: not-allowed;">Unavailable</button>
                         </div>
                     </div>
                 </div>
@@ -273,9 +716,9 @@
                 <h2>Join the Oravia Premium Membership</h2>
                 <p>Unlock everything we create. Get unrestricted access to our growing library of templates, resources, and expert-level files.</p>
                 <ul class="subs-list">
-                    <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Access all active templates & sheets</li>
-                    <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Fresh digital guides added each month</li>
-                    <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Exclusive customer-only priority support</li>
+                    <li>✓ Access all active templates & sheets</li>
+                    <li>✓ Fresh digital guides added each month</li>
+                    <li>✓ Exclusive customer-only priority support</li>
                 </ul>
             </div>
             <div class="subs-card">
@@ -288,7 +731,7 @@
         </div>
     </section>
 
-    <!-- Reviews -->
+    <!-- Reviews / Testimonials -->
     <section class="sec" id="reviews">
         <div class="container">
             <div class="sec-head">
@@ -356,5 +799,39 @@
         </div>
     </footer>
 
+    <script>
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Simple scroll animation for elements
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.sec-head, .testi-card, .product-card, .how-step, .subs-card').forEach(el => {
+            el.style.opacity = 0;
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
 </body>
 </html>
